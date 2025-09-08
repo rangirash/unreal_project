@@ -5,7 +5,8 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
-				"D:/games/firstdaddy/Content/FirstPerson/Blueprints/BP_FirstPersonCharacter.uasset"
+				"D:/games/firstdaddy/Content/FirstPerson/Blueprints/BP_FirstPersonCharacter.uasset",
+				"D:/games/unreal_project/Content/FirstPerson/Blueprints/BP_FirstPersonCharacter.uasset"
 			]
 		}
 	]
